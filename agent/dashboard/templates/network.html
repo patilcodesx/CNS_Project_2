@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Security - AI Ransomware Defender</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold text-gray-800">🌐 Network Security</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="/" class="text-gray-600 hover:text-gray-900">Dashboard</a>
+                    <span id="systemStatus" class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800">
+                        <span class="live-indicator live-online"></span>
+                        System Online
+                    </span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto py-6 px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-6">
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-2">Network Status</h3>
+                <div class="text-3xl font-bold text-green-500" id="networkStatus">ONLINE</div>
+                <div class="text-sm text-gray-400">Connection state</div>
+            </div>
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-2">SMB Traffic</h3>
+                <div class="text-3xl font-bold" id="smbTraffic">0</div>
+                <div class="text-sm text-gray-400">Port 445 activity</div>
+            </div>
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-2">Blocked IPs</h3>
+                <div class="text-3xl font-bold text-orange-500" id="blockedIPs">0</div>
+                <div class="text-sm text-gray-400">Today</div>
+            </div>
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-2">Alerts</h3>
+                <div class="text-3xl font-bold text-red-500" id="networkAlerts">0</div>
+                <div class="text-sm text-gray-400">Suspicious activity</div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-4">Network Scanner</h3>
+                <button onclick="scanNetwork()" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded mb-4">
+                    🔍 Scan Network Activity
+                </button>
+                <div id="networkResults" class="space-y-2 max-h-64 overflow-y-auto"></div>
+            </div>
+
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-4">Emergency Actions</h3>
+                <div class="space-y-3">
+                    <button onclick="isolateNetwork()" class="w-full bg-red-500 hover:bg-red-600 text-white px-4 py-3 rounded font-bold">
+                        🚨 ISOLATE NETWORK
+                    </button>
+                    <button onclick="restoreNetwork()" class="w-full bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded font-bold">
+                        ✅ RESTORE NETWORK
+                    </button>
+                </div>
+                <div id="actionStatus" class="mt-4 text-sm"></div>
+            </div>
+        </div>
+
+        <div class="metric-card">
+            <h3 class="text-lg font-semibold mb-4">Real-time Network Monitor</h3>
+            <div id="networkMonitor" class="space-y-2 max-h-80 overflow-y-auto"></div>
+        </div>
+    </main>
+
+    <script src="/static/js/websocket.js"></script>
+    <script>
+        async function scanNetwork() {
+            try {
+                const response = await fetch('/api/v1/network/scan');
+                const data = await response.json();
+                displayNetworkResults(data);
+            } catch (error) {
+                console.error('Network scan error:', error);
+            }
+        }
+
+        function displayNetworkResults(data) {
+            const container = document.getElementById('networkResults');
+            container.innerHTML = '';
+            
+            if (data.connections && data.connections.length > 0) {
+                data.connections.forEach(conn => {
+                    const div = document.createElement('div');
+                    div.className = 'p-2 border rounded bg-white text-sm';
+                    div.innerHTML = `
+                        <div class="flex justify-between">
+                            <span>${conn.local_address} → ${conn.remote_address}</span>
+                            <span class="font-mono">${conn.status}</span>
+                        </div>
+                        <div class="text-xs text-gray-600">PID: ${conn.pid} • ${conn.protocol}</div>
+                    `;
+                    container.appendChild(div);
+                });
+            }
+        }
+
+        async function isolateNetwork() {
+            try {
+                const response = await fetch('/api/v1/network/isolate', { method: 'POST' });
+                const result = await response.json();
+                document.getElementById('actionStatus').innerHTML = 
+                    `<div class="text-red-500 font-bold">${result.message}</div>`;
+            } catch (error) {
+                console.error('Isolation error:', error);
+            }
+        }
+
+        async function restoreNetwork() {
+            try {
+                const response = await fetch('/api/v1/network/restore', { method: 'POST' });
+                const result = await response.json();
+                document.getElementById('actionStatus').innerHTML = 
+                    `<div class="text-green-500 font-bold">${result.message}</div>`;
+            } catch (error) {
+                console.error('Restore error:', error);
+            }
+        }
+
+        // WebSocket handler for real-time network updates
+        function handleRealtimeData(data) {
+            if (data.type === 'network_alert') {
+                const monitor = document.getElementById('networkMonitor');
+                const alertDiv = document.createElement('div');
+                alertDiv.className = 'p-2 border-l-4 border-red-500 bg-red-50';
+                alertDiv.innerHTML = `
+                    <div class="font-bold">${data.data.type}</div>
+                    <div class="text-sm">${data.data.message}</div>
+                    <div class="text-xs text-gray-500">${new Date().toLocaleTimeString()}</div>
+                `;
+                monitor.insertBefore(alertDiv, monitor.firstChild);
+                
+                // Keep only last 20 alerts
+                if (monitor.children.length > 20) {
+                    monitor.removeChild(monitor.lastChild);
+                }
+            }
+        }
+    </script>
+</body>
+</html>

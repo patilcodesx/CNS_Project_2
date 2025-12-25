@@ -1,0 +1,233 @@
+nohup: ignoring input
+2025-11-03 00:14:08,239 - NetworkIsolation - INFO - 🛡️ Network Isolation system initialized
+2025-11-03 00:14:08,240 - EnhancedRansomwareAgent - INFO - 🚀 STARTING NETWORK-ENHANCED AI RANSOMWARE AGENT
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO - ============================================================
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO - 🌐 Server: http://localhost:8082
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO - 📚 Docs: http://localhost:8082/docs
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO - 🔗 WebSocket: ws://localhost:8082/ws
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO - ============================================================
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO - 📋 NEW NETWORK FEATURES:
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO -    GET  /api/v1/detect/network-scan    - Network analysis
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO -    POST /api/v1/prevent/isolate-network - Emergency isolation
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO -    POST /api/v1/prevent/block-ip       - Block IP address
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO -    POST /api/v1/prevent/restore-network - Restore network
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO -    GET  /api/v1/network/status         - Isolation status
+2025-11-03 00:14:08,241 - EnhancedRansomwareAgent - INFO - ============================================================
+INFO:     Started server process [5143]
+INFO:     Waiting for application startup.
+2025-11-03 00:14:08,264 - EnhancedRansomwareAgent - INFO - 🎯 Enhanced Ransomware Agent with Network Monitoring STARTED
+2025-11-03 00:14:08,264 - EnhancedRansomwareAgent - INFO - 📡 Network monitoring: ACTIVE
+2025-11-03 00:14:08,264 - EnhancedRansomwareAgent - INFO - 🔍 Process detection: ACTIVE
+2025-11-03 00:14:08,264 - EnhancedRansomwareAgent - INFO - 📁 File monitoring: ACTIVE
+2025-11-03 00:14:08,264 - EnhancedRansomwareAgent - INFO - 🛡️ Prevention system: ACTIVE
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8082 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56152 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56168 - "GET /health HTTP/1.1" 200 OK
+2025-11-03 00:15:01,009 - ProcessDetector - ERROR - Error analyzing process 1: (pid=1, name='systemd')
+2025-11-03 00:15:01,009 - ProcessDetector - ERROR - Error analyzing process 2: (pid=2, name='kthreadd')
+2025-11-03 00:15:01,009 - ProcessDetector - ERROR - Error analyzing process 3: (pid=3, name='pool_workqueue_release')
+2025-11-03 00:15:01,010 - ProcessDetector - ERROR - Error analyzing process 4: (pid=4, name='kworker/R-rcu_gp')
+2025-11-03 00:15:01,010 - ProcessDetector - ERROR - Error analyzing process 5: (pid=5, name='kworker/R-sync_wq')
+2025-11-03 00:15:01,010 - ProcessDetector - ERROR - Error analyzing process 6: (pid=6, name='kworker/R-slub_flushwq')
+2025-11-03 00:15:01,010 - ProcessDetector - ERROR - Error analyzing process 7: (pid=7, name='kworker/R-netns')
+2025-11-03 00:15:01,010 - ProcessDetector - ERROR - Error analyzing process 8: (pid=8, name='kworker/0:0-events_freezable')
+2025-11-03 00:15:01,011 - ProcessDetector - ERROR - Error analyzing process 9: (pid=9, name='kworker/0:0H-events_highpri')
+2025-11-03 00:15:01,011 - ProcessDetector - ERROR - Error analyzing process 11: (pid=11, name='kworker/u16:0-events_unbound')
+2025-11-03 00:15:01,011 - ProcessDetector - ERROR - Error analyzing process 12: (pid=12, name='kworker/R-mm_percpu_wq')
+2025-11-03 00:15:01,011 - ProcessDetector - ERROR - Error analyzing process 13: (pid=13, name='rcu_tasks_kthread')
+2025-11-03 00:15:01,012 - ProcessDetector - ERROR - Error analyzing process 14: (pid=14, name='rcu_tasks_rude_kthread')
+2025-11-03 00:15:01,013 - ProcessDetector - ERROR - Error analyzing process 15: (pid=15, name='rcu_tasks_trace_kthread')
+2025-11-03 00:15:01,013 - ProcessDetector - ERROR - Error analyzing process 16: (pid=16, name='ksoftirqd/0')
+2025-11-03 00:15:01,013 - ProcessDetector - ERROR - Error analyzing process 17: (pid=17, name='rcu_preempt')
+2025-11-03 00:15:01,014 - ProcessDetector - ERROR - Error analyzing process 18: (pid=18, name='rcu_exp_par_gp_kthread_worker/0')
+2025-11-03 00:15:01,014 - ProcessDetector - ERROR - Error analyzing process 19: (pid=19, name='rcu_exp_gp_kthread_worker')
+2025-11-03 00:15:01,015 - ProcessDetector - ERROR - Error analyzing process 20: (pid=20, name='migration/0')
+2025-11-03 00:15:01,016 - ProcessDetector - ERROR - Error analyzing process 21: (pid=21, name='idle_inject/0')
+2025-11-03 00:15:01,016 - ProcessDetector - ERROR - Error analyzing process 22: (pid=22, name='cpuhp/0')
+2025-11-03 00:15:01,017 - ProcessDetector - ERROR - Error analyzing process 23: (pid=23, name='cpuhp/1')
+2025-11-03 00:15:01,017 - ProcessDetector - ERROR - Error analyzing process 24: (pid=24, name='idle_inject/1')
+2025-11-03 00:15:01,017 - ProcessDetector - ERROR - Error analyzing process 25: (pid=25, name='migration/1')
+2025-11-03 00:15:01,018 - ProcessDetector - ERROR - Error analyzing process 26: (pid=26, name='ksoftirqd/1')
+2025-11-03 00:15:01,018 - ProcessDetector - ERROR - Error analyzing process 28: (pid=28, name='kworker/1:0H-events_highpri')
+2025-11-03 00:15:01,018 - ProcessDetector - ERROR - Error analyzing process 29: (pid=29, name='cpuhp/2')
+2025-11-03 00:15:01,018 - ProcessDetector - ERROR - Error analyzing process 30: (pid=30, name='idle_inject/2')
+2025-11-03 00:15:01,019 - ProcessDetector - ERROR - Error analyzing process 31: (pid=31, name='migration/2')
+2025-11-03 00:15:01,019 - ProcessDetector - ERROR - Error analyzing process 32: (pid=32, name='ksoftirqd/2')
+2025-11-03 00:15:01,019 - ProcessDetector - ERROR - Error analyzing process 33: (pid=33, name='kworker/2:0-events')
+2025-11-03 00:15:01,019 - ProcessDetector - ERROR - Error analyzing process 34: (pid=34, name='kworker/2:0H-events_highpri')
+2025-11-03 00:15:01,020 - ProcessDetector - ERROR - Error analyzing process 35: (pid=35, name='cpuhp/3')
+2025-11-03 00:15:01,020 - ProcessDetector - ERROR - Error analyzing process 36: (pid=36, name='idle_inject/3')
+2025-11-03 00:15:01,020 - ProcessDetector - ERROR - Error analyzing process 37: (pid=37, name='migration/3')
+2025-11-03 00:15:01,021 - ProcessDetector - ERROR - Error analyzing process 38: (pid=38, name='ksoftirqd/3')
+2025-11-03 00:15:01,021 - ProcessDetector - ERROR - Error analyzing process 40: (pid=40, name='kworker/3:0H-events_highpri')
+2025-11-03 00:15:01,021 - ProcessDetector - ERROR - Error analyzing process 42: (pid=42, name='kworker/u16:1-events_unbound')
+2025-11-03 00:15:01,022 - ProcessDetector - ERROR - Error analyzing process 43: (pid=43, name='kworker/u16:2-events_unbound')
+2025-11-03 00:15:01,022 - ProcessDetector - ERROR - Error analyzing process 44: (pid=44, name='kworker/u16:3-events_unbound')
+2025-11-03 00:15:01,023 - ProcessDetector - ERROR - Error analyzing process 45: (pid=45, name='kdevtmpfs')
+2025-11-03 00:15:01,023 - ProcessDetector - ERROR - Error analyzing process 46: (pid=46, name='kworker/R-inet_frag_wq')
+2025-11-03 00:15:01,023 - ProcessDetector - ERROR - Error analyzing process 47: (pid=47, name='kauditd')
+2025-11-03 00:15:01,023 - ProcessDetector - ERROR - Error analyzing process 48: (pid=48, name='khungtaskd')
+2025-11-03 00:15:01,024 - ProcessDetector - ERROR - Error analyzing process 49: (pid=49, name='oom_reaper')
+2025-11-03 00:15:01,024 - ProcessDetector - ERROR - Error analyzing process 50: (pid=50, name='kworker/R-writeback')
+2025-11-03 00:15:01,024 - ProcessDetector - ERROR - Error analyzing process 51: (pid=51, name='kcompactd0')
+2025-11-03 00:15:01,024 - ProcessDetector - ERROR - Error analyzing process 52: (pid=52, name='ksmd')
+2025-11-03 00:15:01,025 - ProcessDetector - ERROR - Error analyzing process 53: (pid=53, name='khugepaged')
+2025-11-03 00:15:01,025 - ProcessDetector - ERROR - Error analyzing process 54: (pid=54, name='kworker/R-kintegrityd')
+2025-11-03 00:15:01,025 - ProcessDetector - ERROR - Error analyzing process 55: (pid=55, name='kworker/R-kblockd')
+2025-11-03 00:15:01,025 - ProcessDetector - ERROR - Error analyzing process 56: (pid=56, name='kworker/R-blkcg_punt_bio')
+2025-11-03 00:15:01,025 - ProcessDetector - ERROR - Error analyzing process 58: (pid=58, name='irq/9-acpi')
+2025-11-03 00:15:01,026 - ProcessDetector - ERROR - Error analyzing process 59: (pid=59, name='kworker/1:1-cgroup_destroy')
+2025-11-03 00:15:01,026 - ProcessDetector - ERROR - Error analyzing process 60: (pid=60, name='kworker/3:1-i915-unordered')
+2025-11-03 00:15:01,026 - ProcessDetector - ERROR - Error analyzing process 61: (pid=61, name='kworker/R-tpm_dev_wq')
+2025-11-03 00:15:01,026 - ProcessDetector - ERROR - Error analyzing process 62: (pid=62, name='kworker/R-edac-poller')
+2025-11-03 00:15:01,027 - ProcessDetector - ERROR - Error analyzing process 63: (pid=63, name='kworker/R-devfreq_wq')
+2025-11-03 00:15:01,027 - ProcessDetector - ERROR - Error analyzing process 64: (pid=64, name='kworker/3:2-events')
+2025-11-03 00:15:01,027 - ProcessDetector - ERROR - Error analyzing process 65: (pid=65, name='kworker/2:1H-kblockd')
+2025-11-03 00:15:01,027 - ProcessDetector - ERROR - Error analyzing process 66: (pid=66, name='kswapd0')
+2025-11-03 00:15:01,028 - ProcessDetector - ERROR - Error analyzing process 73: (pid=73, name='kworker/R-kthrotld')
+2025-11-03 00:15:01,028 - ProcessDetector - ERROR - Error analyzing process 77: (pid=77, name='kworker/R-acpi_thermal_pm')
+2025-11-03 00:15:01,028 - ProcessDetector - ERROR - Error analyzing process 78: (pid=78, name='hwrng')
+2025-11-03 00:15:01,028 - ProcessDetector - ERROR - Error analyzing process 80: (pid=80, name='kworker/R-mld')
+2025-11-03 00:15:01,029 - ProcessDetector - ERROR - Error analyzing process 81: (pid=81, name='kworker/R-ipv6_addrconf')
+2025-11-03 00:15:01,029 - ProcessDetector - ERROR - Error analyzing process 82: (pid=82, name='kworker/1:1H-kblockd')
+2025-11-03 00:15:01,029 - ProcessDetector - ERROR - Error analyzing process 90: (pid=90, name='kworker/R-kstrp')
+2025-11-03 00:15:01,029 - ProcessDetector - ERROR - Error analyzing process 98: (pid=98, name='kworker/u17:0-rtw_tx_wq')
+2025-11-03 00:15:01,030 - ProcessDetector - ERROR - Error analyzing process 103: (pid=103, name='kworker/R-cryptd')
+2025-11-03 00:15:01,030 - ProcessDetector - ERROR - Error analyzing process 221: (pid=221, name='kworker/0:1H-events_highpri')
+2025-11-03 00:15:01,030 - ProcessDetector - ERROR - Error analyzing process 251: (pid=251, name='kworker/3:1H-events_highpri')
+2025-11-03 00:15:01,031 - ProcessDetector - ERROR - Error analyzing process 278: (pid=278, name='kworker/2:2-events')
+2025-11-03 00:15:01,032 - ProcessDetector - ERROR - Error analyzing process 304: (pid=304, name='kworker/1:3-events')
+2025-11-03 00:15:01,032 - ProcessDetector - ERROR - Error analyzing process 309: (pid=309, name='irq/147-DELL0AB0:00')
+2025-11-03 00:15:01,033 - ProcessDetector - ERROR - Error analyzing process 310: (pid=310, name='irq/148-aerdrv')
+2025-11-03 00:15:01,033 - ProcessDetector - ERROR - Error analyzing process 311: (pid=311, name='irq/148-pcie-dpc')
+2025-11-03 00:15:01,033 - ProcessDetector - ERROR - Error analyzing process 313: (pid=313, name='kworker/0:2-i915-unordered')
+2025-11-03 00:15:01,034 - ProcessDetector - ERROR - Error analyzing process 314: (pid=314, name='kworker/R-ttm')
+2025-11-03 00:15:01,034 - ProcessDetector - ERROR - Error analyzing process 315: (pid=315, name='card0-crtc0')
+2025-11-03 00:15:01,034 - ProcessDetector - ERROR - Error analyzing process 316: (pid=316, name='card0-crtc1')
+2025-11-03 00:15:01,034 - ProcessDetector - ERROR - Error analyzing process 317: (pid=317, name='card0-crtc2')
+2025-11-03 00:15:01,035 - ProcessDetector - ERROR - Error analyzing process 318: (pid=318, name='card0-crtc3')
+2025-11-03 00:15:01,035 - ProcessDetector - ERROR - Error analyzing process 319: (pid=319, name='kworker/R-ata_sff')
+2025-11-03 00:15:01,035 - ProcessDetector - ERROR - Error analyzing process 320: (pid=320, name='scsi_eh_0')
+2025-11-03 00:15:01,035 - ProcessDetector - ERROR - Error analyzing process 321: (pid=321, name='kworker/R-scsi_tmf_0')
+2025-11-03 00:15:01,036 - ProcessDetector - ERROR - Error analyzing process 322: (pid=322, name='scsi_eh_1')
+2025-11-03 00:15:01,036 - ProcessDetector - ERROR - Error analyzing process 323: (pid=323, name='kworker/R-scsi_tmf_1')
+2025-11-03 00:15:01,036 - ProcessDetector - ERROR - Error analyzing process 325: (pid=325, name='kworker/R-nvme-wq')
+2025-11-03 00:15:01,036 - ProcessDetector - ERROR - Error analyzing process 326: (pid=326, name='kworker/R-nvme-reset-wq')
+2025-11-03 00:15:01,036 - ProcessDetector - ERROR - Error analyzing process 327: (pid=327, name='kworker/R-nvme-delete-wq')
+2025-11-03 00:15:01,037 - ProcessDetector - ERROR - Error analyzing process 369: (pid=369, name='jbd2/sda3-8')
+2025-11-03 00:15:01,037 - ProcessDetector - ERROR - Error analyzing process 370: (pid=370, name='kworker/R-ext4-rsv-conversion')
+2025-11-03 00:15:01,037 - ProcessDetector - ERROR - Error analyzing process 434: (pid=434, name='systemd-journald')
+2025-11-03 00:15:01,038 - ProcessDetector - ERROR - Error analyzing process 451: (pid=451, name='systemd-timesyncd')
+2025-11-03 00:15:01,038 - ProcessDetector - ERROR - Error analyzing process 477: (pid=477, name='systemd-udevd')
+2025-11-03 00:15:01,038 - ProcessDetector - ERROR - Error analyzing process 485: (pid=485, name='psimon')
+2025-11-03 00:15:01,038 - ProcessDetector - ERROR - Error analyzing process 583: (pid=583, name='watchdogd')
+2025-11-03 00:15:01,039 - ProcessDetector - ERROR - Error analyzing process 587: (pid=587, name='irq/156-mei_me')
+2025-11-03 00:15:01,039 - ProcessDetector - ERROR - Error analyzing process 601: (pid=601, name='kworker/R-cfg80211')
+2025-11-03 00:15:01,039 - ProcessDetector - ERROR - Error analyzing process 618: (pid=618, name='kworker/u17:1-rtw_tx_wq')
+2025-11-03 00:15:01,039 - ProcessDetector - ERROR - Error analyzing process 619: (pid=619, name='kworker/u17:2-rtw_tx_wq')
+2025-11-03 00:15:01,039 - ProcessDetector - ERROR - Error analyzing process 627: (pid=627, name='irq/158-rtw88_pci')
+2025-11-03 00:15:01,040 - ProcessDetector - ERROR - Error analyzing process 655: (pid=655, name='haveged')
+2025-11-03 00:15:01,040 - ProcessDetector - ERROR - Error analyzing process 656: (pid=656, name='kworker/u16:4')
+2025-11-03 00:15:01,040 - ProcessDetector - ERROR - Error analyzing process 657: (pid=657, name='accounts-daemon')
+2025-11-03 00:15:01,040 - ProcessDetector - ERROR - Error analyzing process 658: (pid=658, name='bluetoothd')
+2025-11-03 00:15:01,041 - ProcessDetector - ERROR - Error analyzing process 660: (pid=660, name='kworker/3:5-events')
+2025-11-03 00:15:01,041 - ProcessDetector - ERROR - Error analyzing process 663: (pid=663, name='dbus-daemon')
+2025-11-03 00:15:01,041 - ProcessDetector - ERROR - Error analyzing process 667: (pid=667, name='polkitd')
+2025-11-03 00:15:01,042 - ProcessDetector - ERROR - Error analyzing process 668: (pid=668, name='smartd')
+2025-11-03 00:15:01,042 - ProcessDetector - ERROR - Error analyzing process 669: (pid=669, name='systemd-logind')
+2025-11-03 00:15:01,042 - ProcessDetector - ERROR - Error analyzing process 687: (pid=687, name='NetworkManager')
+2025-11-03 00:15:01,042 - ProcessDetector - ERROR - Error analyzing process 742: (pid=742, name='krfcommd')
+2025-11-03 00:15:01,042 - ProcessDetector - ERROR - Error analyzing process 757: (pid=757, name='ModemManager')
+2025-11-03 00:15:01,043 - ProcessDetector - ERROR - Error analyzing process 876: (pid=876, name='kworker/R-rpciod')
+2025-11-03 00:15:01,043 - ProcessDetector - ERROR - Error analyzing process 877: (pid=877, name='kworker/R-xprtiod')
+2025-11-03 00:15:01,043 - ProcessDetector - ERROR - Error analyzing process 879: (pid=879, name='cron')
+2025-11-03 00:15:01,043 - ProcessDetector - ERROR - Error analyzing process 922: (pid=922, name='wpa_supplicant')
+2025-11-03 00:15:01,044 - ProcessDetector - ERROR - Error analyzing process 931: (pid=931, name='lightdm')
+2025-11-03 00:15:01,044 - ProcessDetector - ERROR - Error analyzing process 944: (pid=944, name='Xorg')
+2025-11-03 00:15:01,044 - ProcessDetector - ERROR - Error analyzing process 945: (pid=945, name='agetty')
+2025-11-03 00:15:01,044 - ProcessDetector - ERROR - Error analyzing process 1006: (pid=1006, name='psimon')
+2025-11-03 00:15:01,045 - ProcessDetector - ERROR - Error analyzing process 1041: (pid=1041, name='rtkit-daemon')
+2025-11-03 00:15:01,045 - ProcessDetector - ERROR - Error analyzing process 1113: (pid=1113, name='splunkd')
+2025-11-03 00:15:01,045 - ProcessDetector - ERROR - Error analyzing process 1114: (pid=1114, name='splunkd')
+2025-11-03 00:15:01,045 - ProcessDetector - ERROR - Error analyzing process 1190: (pid=1190, name='lightdm')
+2025-11-03 00:15:01,046 - ProcessDetector - ERROR - Error analyzing process 1265: (pid=1265, name='mongod')
+2025-11-03 00:15:01,046 - ProcessDetector - ERROR - Error analyzing process 1303: (pid=1303, name='systemd')
+2025-11-03 00:15:01,046 - ProcessDetector - ERROR - Error analyzing process 1304: (pid=1304, name='(sd-pam)')
+2025-11-03 00:15:01,057 - ProcessDetector - ERROR - Error analyzing process 1412: (pid=1412, name='splunkd')
+2025-11-03 00:15:01,059 - ProcessDetector - ERROR - Error analyzing process 1497: (pid=1497, name='python3.9')
+2025-11-03 00:15:01,065 - ProcessDetector - ERROR - Error analyzing process 1573: (pid=1573, name='ssh-agent')
+2025-11-03 00:15:01,065 - ProcessDetector - ERROR - Error analyzing process 1581: (pid=1581, name='gpg-agent')
+2025-11-03 00:15:01,072 - ProcessDetector - ERROR - Error analyzing process 1606: (pid=1606, name='sh')
+2025-11-03 00:15:01,072 - ProcessDetector - ERROR - Error analyzing process 1607: (pid=1607, name='python3.9')
+2025-11-03 00:15:01,072 - ProcessDetector - ERROR - Error analyzing process 1617: (pid=1617, name='sh')
+2025-11-03 00:15:01,073 - ProcessDetector - ERROR - Error analyzing process 1618: (pid=1618, name='python3.9')
+2025-11-03 00:15:01,091 - ProcessDetector - ERROR - Error analyzing process 1822: (pid=1822, name='upowerd')
+2025-11-03 00:15:01,104 - ProcessDetector - ERROR - Error analyzing process 1917: (pid=1917, name='colord')
+2025-11-03 00:15:01,106 - ProcessDetector - ERROR - Error analyzing process 1976: (pid=1976, name='udisksd')
+2025-11-03 00:15:01,131 - ProcessDetector - ERROR - Error analyzing process 3291: (pid=3291, name='fusermount3')
+2025-11-03 00:15:01,134 - ProcessDetector - ERROR - Error analyzing process 3364: (pid=3364, name='pcscd')
+2025-11-03 00:15:01,146 - ProcessDetector - ERROR - Error analyzing process 3766: (pid=3766, name='kworker/u17:3-rtw_tx_wq')
+2025-11-03 00:15:01,151 - ProcessDetector - ERROR - Error analyzing process 5602: (pid=5602, name='compsup')
+2025-11-03 00:15:01,151 - ProcessDetector - ERROR - Error analyzing process 5621: (pid=5621, name='identity')
+2025-11-03 00:15:01,151 - ProcessDetector - ERROR - Error analyzing process 5629: (pid=5629, name='agent-manager')
+2025-11-03 00:15:01,152 - ProcessDetector - ERROR - Error analyzing process 5673: (pid=5673, name='sh')
+2025-11-03 00:15:01,152 - ProcessDetector - ERROR - Error analyzing process 5674: (pid=5674, name='python3.9')
+2025-11-03 00:15:01,153 - ProcessDetector - ERROR - Error analyzing process 5689: (pid=5689, name='sh')
+2025-11-03 00:15:01,153 - ProcessDetector - ERROR - Error analyzing process 5690: (pid=5690, name='python3.9')
+INFO:     127.0.0.1:56172 - "GET /api/v1/detect/scan-all HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56176 - "GET /api/v1/detect/network-scan HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/uvicorn/protocols/http/h11_impl.py", line 408, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/uvicorn/middleware/proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/fastapi/applications.py", line 1106, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/starlette/applications.py", line 122, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/starlette/middleware/errors.py", line 184, in __call__
+    raise exc
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/starlette/middleware/errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/starlette/middleware/exceptions.py", line 79, in __call__
+    raise exc
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/starlette/middleware/exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/fastapi/middleware/asyncexitstack.py", line 20, in __call__
+    raise e
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/fastapi/middleware/asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/starlette/routing.py", line 718, in __call__
+    await route.handle(scope, receive, send)
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/starlette/routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/starlette/routing.py", line 66, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/fastapi/routing.py", line 274, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        dependant=dependant, values=values, is_coroutine=is_coroutine
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/bhavesh/cns-ai-ransomware-agent/cns-env/lib/python3.13/site-packages/fastapi/routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bhavesh/cns-ai-ransomware-agent/agent_app_enhanced.py", line 179, in network_scan
+    results = ensemble_detector.analyze_network_only()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EnsembleDetector' object has no attribute 'analyze_network_only'
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2025-11-03 00:16:28,380 - EnhancedRansomwareAgent - INFO - 🛑 Enhanced Ransomware Agent STOPPED
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5143]

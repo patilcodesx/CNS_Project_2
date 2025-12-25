@@ -1,0 +1,29 @@
+2025-11-03 00:24:20,802 - NetworkMonitor - INFO - 🔄 Network Monitor initialized
+2025-11-03 00:24:20,975 - MLDetector - INFO - ✅ ML models initialized (mock mode)
+2025-11-03 00:24:20,976 - MLDetector - INFO - 🤖 ML Ransomware Detector initialized
+2025-11-03 00:24:20,976 - EnsembleMLDetector - INFO - 🎯 Ensemble ML Detector initialized
+2025-11-03 00:24:20,976 - NetworkIsolation - INFO - 🛡️ Network Isolation system initialized
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - 🧠 STARTING ML-ENHANCED AI RANSOMWARE AGENT
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - ============================================================
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - 🌐 Server: http://localhost:8083
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - 📚 Docs: http://localhost:8083/docs
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - 🔗 WebSocket: ws://localhost:8083/ws
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - ============================================================
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - 🤖 NEW MACHINE LEARNING FEATURES:
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO -    GET  /api/v1/detect/ml-scan        - ML system scan
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO -    POST /api/v1/detect/analyze-process-ml - ML process analysis
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO -    GET  /api/v1/ml/status            - ML system status
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - ============================================================
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - 📊 ML MODELS AVAILABLE:
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO -    • Random Forest Classifier
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO -    • Neural Network Detector
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO -    • Anomaly Detection
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO -    • Behavioral Analysis
+2025-11-03 00:24:20,978 - MLEnhancedAgent - INFO - ============================================================
+2025-11-03 00:24:21,000 - MLEnhancedAgent - INFO - 🧠 ML-Enhanced Ransomware Agent STARTED
+2025-11-03 00:24:21,001 - MLEnhancedAgent - INFO - 🤖 Machine Learning: ACTIVE
+2025-11-03 00:24:21,001 - MLEnhancedAgent - INFO - 📡 Network monitoring: ACTIVE
+2025-11-03 00:24:21,001 - MLEnhancedAgent - INFO - 🔍 Process detection: ACTIVE
+2025-11-03 00:24:21,001 - MLEnhancedAgent - INFO - 📁 File monitoring: ACTIVE
+2025-11-03 00:24:21,001 - MLEnhancedAgent - INFO - 🛡️ Prevention system: ACTIVE
+2025-11-03 00:24:28,331 - MLEnhancedAgent - INFO - 🛑 ML-Enhanced Ransomware Agent STOPPED

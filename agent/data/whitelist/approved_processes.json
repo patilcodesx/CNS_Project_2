@@ -1,0 +1,32 @@
+{
+  "approved_processes": [
+    "systemd",
+    "bash",
+    "python",
+    "curl",
+    "wget",
+    "ping",
+    "ls",
+    "cat",
+    "grep",
+    "find",
+    "ps",
+    "top",
+    "htop",
+    "firefox",
+    "chrome",
+    "nautilus",
+    "gedit",
+    "code",
+    "ssh",
+    "scp",
+    "rsync"
+  ],
+  "approved_paths": [
+    "/bin/",
+    "/usr/bin/",
+    "/usr/local/bin/",
+    "/opt/",
+    "/snap/bin/"
+  ]
+}

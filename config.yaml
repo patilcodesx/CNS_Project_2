@@ -1,0 +1,31 @@
+agent:
+  id: "PC-A"
+  name: "Kali-Agent-01"
+  central_hub_url: "ws://localhost:8000/ws"
+  central_api_url: "http://localhost:8000/api/v1"
+  
+detection:
+  suspicion_threshold: 25
+  confidence_threshold: 0.7
+  scan_interval: 5
+  
+monitoring:
+  file_watch_paths: ["/home/kali/Desktop", "/home/kali/Documents"]
+  process_scan_interval: 2
+  network_scan_interval: 10
+  
+prevention:
+  auto_kill_process: true
+  auto_lock_files: true
+  auto_isolate_network: true
+  emergency_backup_path: "/home/kali/cns-backups"
+  
+zero_trust:
+  enabled: true
+  whitelist_path: "agent/zero_trust/whitelist.json"
+  strict_mode: true
+  
+logging:
+  level: "INFO"
+  file_path: "agent/data/logs/agent.log"
+  max_size_mb: 100

@@ -1,0 +1,23 @@
+AI RANSOMWARE AGENT PROJECT STRUCTURE
+=====================================
+
+MAIN FILES:
+$(find . -name "*.py" -type f | grep -v "__pycache__" | head -20)
+
+PROJECT STRUCTURE:
+$(tree -L 3 -I '__pycache__|cns-env|*.log' 2>/dev/null || find . -type d | head -20)
+
+KEY COMPONENTS:
+- FastAPI servers on multiple ports
+- ML detection engines
+- File protection system
+- Backup & recovery
+- Web dashboard
+- Network security monitoring
+
+CURRENT WORKFLOW:
+Manual API calls → Detection → Response
+
+DESIRED WORKFLOW:
+Automatic AI monitoring → Instant detection → Auto-response
+

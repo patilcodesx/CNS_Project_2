@@ -1,0 +1,38 @@
+{
+  "process_execution": {
+    "enabled": true,
+    "whitelist_only": true,
+    "block_suspicious_names": true,
+    "require_digital_signature": false,
+    "max_cpu_percent": 80,
+    "max_memory_percent": 70
+  },
+  "file_access": {
+    "enabled": true,
+    "protected_directories": [
+      "/home/{user}/Documents",
+      "/home/{user}/Desktop",
+      "/home/{user}/Downloads",
+      "/etc",
+      "/bin",
+      "/usr/bin"
+    ],
+    "block_encryption_patterns": true
+  },
+  "network_access": {
+    "enabled": true,
+    "block_smb_outbound": true,
+    "block_unknown_outbound": false,
+    "allowed_ports": [
+      80,
+      443,
+      53
+    ]
+  },
+  "behavior_monitoring": {
+    "enabled": true,
+    "max_file_operations_per_second": 50,
+    "max_network_connections": 10,
+    "block_rapid_process_creation": true
+  }
+}

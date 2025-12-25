@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process Monitor - AI Ransomware Defender</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body class="bg-gray-100">
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold text-gray-800">🛡️ Process Monitor</h1>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="/" class="text-gray-600 hover:text-gray-900">Dashboard</a>
+                    <span id="systemStatus" class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800">
+                        <span class="live-indicator live-online"></span>
+                        System Online
+                    </span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto py-6 px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-2">Active Processes</h3>
+                <div class="text-3xl font-bold" id="activeProcesses">0</div>
+                <div class="text-sm text-gray-400">Real-time count</div>
+            </div>
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-2">Suspicious Processes</h3>
+                <div class="text-3xl font-bold text-red-500" id="suspiciousProcesses">0</div>
+                <div class="text-sm text-gray-400">Currently detected</div>
+            </div>
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-2">Blocked Today</h3>
+                <div class="text-3xl font-bold text-orange-500" id="blockedProcesses">0</div>
+                <div class="text-sm text-gray-400">Zero-Trust actions</div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-4">Process Scanner</h3>
+                <button onclick="scanProcesses()" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded mb-4">
+                    🔍 Scan Running Processes
+                </button>
+                <div id="processResults" class="space-y-2 max-h-96 overflow-y-auto"></div>
+            </div>
+
+            <div class="metric-card">
+                <h3 class="text-lg font-semibold mb-4">Zero-Trust Whitelist</h3>
+                <div class="space-y-2 mb-4">
+                    <input type="text" id="processName" placeholder="Process name (e.g., chrome.exe)" class="w-full p-2 border rounded">
+                    <button onclick="addToWhitelist()" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded">
+                        ✅ Add to Whitelist
+                    </button>
+                </div>
+                <div id="whitelistStatus" class="text-sm"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/static/js/websocket.js"></script>
+    <script>
+        async function scanProcesses() {
+            try {
+                const response = await fetch('/api/v1/detect/ml-scan');
+                const data = await response.json();
+                displayProcessResults(data);
+            } catch (error) {
+                console.error('Scan error:', error);
+            }
+        }
+
+        function displayProcessResults(data) {
+            const container = document.getElementById('processResults');
+            container.innerHTML = '';
+            
+            if (data.processes && data.processes.length > 0) {
+                data.processes.forEach(process => {
+                    const threatClass = process.threat_level === 'HIGH' ? 'text-red-500' : 
+                                      process.threat_level === 'MEDIUM' ? 'text-orange-500' : 'text-green-500';
+                    
+                    const div = document.createElement('div');
+                    div.className = 'p-3 border rounded bg-white';
+                    div.innerHTML = `
+                        <div class="flex justify-between">
+                            <span class="font-mono">${process.name}</span>
+                            <span class="${threatClass} font-bold">${process.threat_level}</span>
+                        </div>
+                        <div class="text-sm text-gray-600">Score: ${process.threat_score}</div>
+                    `;
+                    container.appendChild(div);
+                });
+            }
+        }
+
+        async function addToWhitelist() {
+            const processName = document.getElementById('processName').value;
+            if (!processName) return;
+
+            try {
+                const response = await fetch('/api/v1/zero-trust/whitelist/add', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ process_name: processName })
+                });
+                
+                const result = await response.json();
+                document.getElementById('whitelistStatus').textContent = 
+                    result.message || 'Process added to whitelist';
+                
+                document.getElementById('processName').value = '';
+            } catch (error) {
+                console.error('Whitelist error:', error);
+            }
+        }
+    </script>
+</body>
+</html>

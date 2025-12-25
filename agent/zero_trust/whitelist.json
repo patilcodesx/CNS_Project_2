@@ -1,0 +1,21 @@
+{
+  "approved_processes": [
+    "firefox",
+    "chrome",
+    "code",
+    "bash",
+    "python",
+    "java",
+    "node"
+  ],
+  "approved_directories": [
+    "/home/kali/Downloads",
+    "/tmp"
+  ],
+  "suspicious_patterns": [
+    "crypto",
+    "encrypt",
+    "ransom",
+    "locker"
+  ]
+}
